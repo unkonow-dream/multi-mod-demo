@@ -1,0 +1,33 @@
+autoDetectedPackages:
+- com.sakura.democommon.domain
+- com.sakura.democore.common
+- com.sakura.democore.config
+- com.sakura.democore.exception
+- com.sakura.democore.filter
+- com.sakura.democore.handler
+- com.sakura.democore.utils
+- com.sakura.demoservice.config
+- com.sakura.demoservice.mapper
+- com.sakura.demoservice.service
+- com.sakura.demoweb
+enableAutoDetect: true
+entryDisplayConfig:
+  excludedPathPatterns: []
+  skipJsCss: true
+funcDisplayConfig:
+  skipConstructors: false
+  skipFieldAccess: true
+  skipFieldChange: true
+  skipGetters: false
+  skipNonProjectPackages: false
+  skipPrivateMethods: false
+  skipSetters: false
+ignoreSameClassCall: null
+ignoreSamePackageCall: null
+includedPackagePrefixes: null
+includedParentClasses: null
+name: xcodemap-filter
+recordMode: all
+sourceDisplayConfig:
+  color: blue
+startOnDebug: false
